@@ -6,7 +6,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    steps:
+ steps:
       - name: Download project
         uses: actions/checkout@v4
 
