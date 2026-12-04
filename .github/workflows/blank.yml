@@ -37,3 +37,4 @@ jobs:
         with:
           name: Bright-Cleaning-APK
           path: project/**/app/build/outputs/apk/debug/*.apk
+        
