@@ -1,5 +1,4 @@
-
-package .brightcleaning.app
+package `in`.brightcleaning.app
 
 import android.app.Activity
 import android.os.Bundle
