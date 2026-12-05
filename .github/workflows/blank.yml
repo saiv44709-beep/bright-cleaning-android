@@ -1,5 +1,4 @@
-
-name: Bright Cleaning Android APK
+name: Bright Cleaning APK Build
 
 on:
   workflow_dispatch:
@@ -21,8 +20,16 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Check project files
-        run: |
-          echo "Checking Bright Cleaning project"
-          ls -la
-          
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build APK
+        run: gradle assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bright-Cleaning-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
