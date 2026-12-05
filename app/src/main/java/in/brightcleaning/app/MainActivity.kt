@@ -1,4 +1,5 @@
-package in.brightcleaning.app
+
+package .brightcleaning.app
 
 import android.app.Activity
 import android.os.Bundle
@@ -14,7 +15,7 @@ class MainActivity : Activity() {
         webView.settings.domStorageEnabled = true
         webView.webViewClient = WebViewClient()
 
-        webView.loadUrl("https://headless-mdmkbwkslkj-saiv44709-1409.wix-site-host.com/")
+        webView.loadUrl("https://headless-mdmkbwkslkj-saiv44709-1409.wix-site-host.com")
 
         setContentView(webView)
     }
