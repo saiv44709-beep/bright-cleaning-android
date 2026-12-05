@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "in.brightcleaning.app"
+    namespace = "brightcleaning.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "in.brightcleaning.app"
+        applicationId = "brightcleaning.app"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
